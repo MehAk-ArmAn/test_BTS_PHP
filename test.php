@@ -3,7 +3,7 @@
 $title = "💜 BTS 💜";
 
 // members
-$members = array("RM", "Jin", "Suga", "J-Hope", "Jimin", "V", "JungKook", "RM");
+$members = array("RM", "Jin", "Suga", "J-Hope", "Jimin", "V", "JungKook", "RM", "Jimin");
 
 // SHORT lyric/quotes lines
 $quotes = array(
@@ -15,6 +15,7 @@ $quotes = array(
     "Sometimes silence says everything.",
     "I won’t run away anymore.",
     "Haters gon' hate, players gon' play, Live a life.",
+    "If you can't fly, then run."
 );
 
 // vibe
@@ -89,11 +90,13 @@ $emoji = "💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜";
 
 <div class="card">
 
-    <div class="emoji"><?php echo $emoji; ?></div>
+<!--    <div class="emoji"><?php echo $emoji; ?></div>             -->
 
     <br> <!-- Line-breaker -->
 
     <h1><?php echo $title; ?></h1>
+
+    <br> <!-- Line-breaker -->
 
     <?php
     // loop through members + lyrics/quotes
@@ -109,10 +112,6 @@ $emoji = "💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜 ✨ 💜";
         echo "</div>";
     }
     ?>
-
-    <br> <!-- Line-breaker -->
-
-    <div class="emoji"><?php echo $emoji; ?></div>
 
 </div>
 
